@@ -42,7 +42,7 @@ This is the most powerful version of the pack, it gets more frequent updates, it
 
 There are more tools like Kegworks that are not yet compatible with Heroic (at the moment of writing this page)
 
-## Will <my game> work?
+## Will "my game" work?
 
 As mentioned before, you have to try the different layers and hope for the best, there's a not-small chance for games to just not work on MacOS (games with Anti-Cheat software will almost always not work on MacOS).
 
