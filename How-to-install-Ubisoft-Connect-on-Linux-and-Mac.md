@@ -13,7 +13,7 @@
 
 # Wine/Proton/Crossover note:
 
-On Linux, use the latest GE-Proton if possible. on MacOS, use the latest commercial Crossover version.
+On Linux, use the latest GE-Proton if possible. on MacOS, use the latest commercial Crossover version (GPTK can't run Ubisoft Connect).
 
 
 ***
