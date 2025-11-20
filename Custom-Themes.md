@@ -52,3 +52,7 @@ We recommend NOT using them as file names unless you want to extend the built-in
 - Don't overuse animations/transitions (some animations can impact performance a lot)
 - Use the body class name as the base selector for all rules
 - If linking to external resources, make sure they are optimized in size and quality
+
+## Custom CSS advanced feature
+
+This page only covers the use of Custom CSS Themes. If you are looking for the `Custom CSS` feature in Settings > Advanced, check [this other page](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Custom-CSS-Snippets).
