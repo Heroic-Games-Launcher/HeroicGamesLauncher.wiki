@@ -65,6 +65,12 @@ To install or update it, open a terminal and run this command:
 softwareupdate --install-rosetta
 ```
 
+When Rosetta is missing or outdated, this error shows up in the logs:
+
+```
+Error: spawn Unknown system error -86
+```
+
 ## Intel chips
 
 Mac computers with Intel chips do not need a translation layer, but they cannot use the modern Game Porting Toolkit. In this case, your options are Wine-Crossover, Wine-Staging/Wine-Devel, or Crossover.
