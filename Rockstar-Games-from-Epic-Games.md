@@ -43,6 +43,26 @@ The only option that works on Mac is to use the commercial version of [Crossover
 
 This will ONLY work on Windows. Rockstar added Battleye anticheat without enabling the Linux support https://www.gamingonlinux.com/2024/09/grand-theft-auto-v-gets-battleye-anti-cheat-breaks-online-play-on-steam-deck-linux/. This means online **does NOT work** on Linux nor MacOS and **there's nothing that can be done to fix that**.
 
+## Red Dead Redemption 2 fails to open with `exited unexpectedly`
+
+This is meant to solve this issue:
+
+<img width="948" height="308" alt="image" src="https://github.com/user-attachments/assets/34dc018b-3b2b-431f-80fe-5fa5d6f650c3" />
+
+1. in Heroic, in the game's settings, in the [Environment variables table](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables), add this one (check attached image on how it should look like after added) `Variable Name` => `WINEDLLOVERRIDES`, `Value` => `vulkan-1=n,b`. It should look like this:
+
+<img width="655" height="91" alt="image" src="https://github.com/user-attachments/assets/6b00d378-40c8-41e1-bd36-70effc9e1156" />
+
+2. try to run the game now: it will show a Social Club Error screen, close the game (this is needed so it creates the settings folder)
+
+<img width="899" height="297" alt="image" src="https://github.com/user-attachments/assets/a7910922-f056-4768-b61d-b9bbd54534c0" />
+
+3. then, look for a file called `system.xml` insdie the RDR2 prefix, it should be in something like ... `.../Games/Heroic/Prefixes/Red Dead Redemption 2/drive_c/users/steamuser/Documents/Rockstar Games/Red Dead Redemption 2/Settings/system.xml`
+
+4. open the file with a text editor and look for a line that looks like this: `<API>kSettingAPI_Vulcan</API>` and change it to look like this `<API>kSettingAPI_DX12</API>` (replacing Vulcan with DX12), and save the change
+
+Now the game should launch properly
+
 ## "com.epicgames.launcher" protocol issue (only on Windows)
 
 > [!NOTE]  
