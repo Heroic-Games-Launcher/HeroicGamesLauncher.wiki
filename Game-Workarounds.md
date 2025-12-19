@@ -8,15 +8,23 @@ For Cloud Sync to work as expected, where a game saves and syncs is very importa
 
 ### Humankind
 
+------
+
 If your game is crashing on launch, you need to enable the EOS overlay.
 
 ### SUPERHOT
+
+------
+
 The SUPERHOT launcher does not work with Heroic, since it also uses some Electron components. Luckily, bypassing it is easy:
 1. Open up the game-specific settings for SUPERHOT.
 2. At the "Select an alternative EXE to run" option, type in "SH.exe".
 
 
 ### Redout: Enhanced Edition
+
+------
+
 This game runs good by using Wine Staging, it just needs a few extra steps:
 1. Install VcRedist 2015-2018 (using winetricks or downloading from Microsoft Website) on the Wine Prefix.
 2. Go to the game settings and activate DXVK and VKD3D.
@@ -24,11 +32,17 @@ This game runs good by using Wine Staging, it just needs a few extra steps:
 4. The game should open just fine now.
 
 ### HITMAN 3
+
+------
+
 The game requires to be run on any "FShack" build of Wine or Proton, otherwise it will crash. Once installed, the game will try and download a faulty update, and thus, needs updates disabled.
 1. Open up the game-specific settings for HITMAN 3.
 2. Under "Other", go to "Game Arguments", and add `DXVK_CUSTOM_VENDOR_ID=10de %command% --skip-version-check` to the text field.
 
 ### Bioshock Collection
+
+------
+
 For the game to run we need to skip the launcher and use Wine-GE and DXVK on the prefix. This is valid for all 3 games of the collection.
 1. To skip the launcher, go to the game settings.
 2. Then go to **Other Settings**.
@@ -39,6 +53,8 @@ For the game to run we need to skip the launcher and use Wine-GE and DXVK on the
 7. Now the game should open just fine.
 
 ### Heroes of Might and Magic 3: Complete (from GOG)
+
+------
 
 There seems to be a problem with the game's `xdd.dll` file in the installation folder, it seems to be incompatible with Wine's ddraw. That makes the game fail to open.
 
@@ -56,6 +72,8 @@ There are 2 solutions for the problem
 Based on [this GOG forum post](https://www.gog.com/forum/heroes_of_might_and_magic_series/if_you_cant_get_homm3_to_work_after_the_latest_update_on_linux_with_wine_read_this/post3).
 
 ### Hogwarts Legacy on MacOS
+
+------
 
 If you are on an Intel mac, your only option to get the game working is the commercial version of Crossover. If you are on an Apple Silicon (M chip), you can use the free Game Porting Toolkit 3.
 
