@@ -45,7 +45,9 @@ When using Crossover, winetricks cannot be used. In this case you'll have to use
 
 ### With wine-crossover / wine-staging / wineskin / gptk (or other wine)
 
-For these tools, the same options that are available for Linux can be used: with winetricks or with the `Run EXE in Prefix` option
+For these tools, the same options that are available for Linux can be used: with winetricks or with the `Run EXE in Prefix` option.
+
+Note that, to use the `winetricks` options, you have to make sure you have the correct dependencies of winetricks installed, check https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Using-Heroic-on-a-Mac-computer#winetricks-setup
 
 ## Windows
 
