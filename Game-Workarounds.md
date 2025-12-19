@@ -54,3 +54,25 @@ There are 2 solutions for the problem
 - `sed --in-place 's/xdd\.dll../ddraw.dll/' Heroes3.exe`
 
 Based on [this GOG forum post](https://www.gog.com/forum/heroes_of_might_and_magic_series/if_you_cant_get_homm3_to_work_after_the_latest_update_on_linux_with_wine_read_this/post3).
+
+### Hogwarts Legacy on MacOS
+
+If you are on an Intel mac, your only option to get the game working is the commercial version of Crossover. If you are on an Apple Silicon (M chip), you can use the free Game Porting Toolkit 3.
+
+#### Visual C++ Runtime missing
+
+Heroic tries to autoinstall the `vcrun2022` package with Winetricks, but if you don't have the correct setup for it, it will fail. Make sure this is configured properly before running the game https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Using-Heroic-on-a-Mac-computer#winetricks-setup
+
+If you are still having issues with Visual C++ runtime, read https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Installing-Visual-C---Runtime
+
+#### AMD driver warning
+
+This can be ignored, it's not a real problem. Apple's GPU is incorrectly detected as problematic but it works just fine.
+
+#### Frozen in AMD driver warning after closing the game
+
+When using the Game Porting Toolkit 3, you have to disable the MSync and ESync options in Heroic's settings for the game to open a second time.
+
+#### "Failed to initialize Directx 12. Graphics drivers may require an update, or graphics adapter may not be supported" error
+
+When using Crossover, if you game this warning, try creating a Windows 10 bottle instead of a Windows 11 bottle.
