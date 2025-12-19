@@ -75,4 +75,4 @@ When using the Game Porting Toolkit 3, you have to disable the MSync and ESync o
 
 #### "Failed to initialize Directx 12. Graphics drivers may require an update, or graphics adapter may not be supported" error
 
-When using Crossover, if you game this warning, try creating a Windows 10 bottle instead of a Windows 11 bottle.
+When using Crossover, if you get this warning, try creating a Windows 10 bottle instead of a Windows 11 bottle.
