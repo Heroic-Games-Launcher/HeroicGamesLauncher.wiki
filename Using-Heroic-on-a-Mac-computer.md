@@ -57,7 +57,7 @@ Here are some resources you can check too (keep in mind everything is crowd-sour
 
 ### Rosetta
 
-Apple Silicon chips require a translation layer to understand software made for x86/64 architecture. Apple provides `Rosetta` for this and you'll need this in order to play Windows games through wine/crossover.
+Apple Silicon chips require a translation layer to understand software made for x86/64 architecture. Apple provides `Rosetta` for this and you'll need this in order to play Windows games through wine/crossover/gptk.
 
 To install or update it, open a terminal and run this command:
 
