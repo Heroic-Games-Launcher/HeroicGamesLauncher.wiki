@@ -35,3 +35,12 @@ This page collects a few frequently asked customizations.
  display: none;
 }
 ```
+
+### Change size of library cards
+```
+.gameList {
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+```
+
+Replace the `200px` with values.
