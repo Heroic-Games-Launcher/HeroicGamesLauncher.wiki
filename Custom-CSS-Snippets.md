@@ -36,8 +36,9 @@ This page collects a few frequently asked customizations.
 }
 ```
 
-### Change size of library cards
-```
+## Change size of library cards
+
+```css
 .gameList {
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
 }
