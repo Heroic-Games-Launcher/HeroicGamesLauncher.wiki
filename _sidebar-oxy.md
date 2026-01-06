@@ -30,6 +30,7 @@
   + [Microsoft Visual C++ Runtime](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Installing-Visual-C---Runtime)
   + [Anime Games](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Anime-Games)
   + [Marvel Rivals](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Marvel-Rivals)
+  + [Rocket League](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Rocket-League)
 * Contributing
   * [Contributing](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Contributing)
   * [Translations](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Translations)
