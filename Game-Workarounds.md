@@ -77,13 +77,17 @@ Based on [this GOG forum post](https://www.gog.com/forum/heroes_of_might_and_mag
 
 If you are on an Intel mac, your only option to get the game working is the commercial version of Crossover. If you are on an Apple Silicon (M chip), you can use the free Game Porting Toolkit 3.
 
-#### Visual C++ Runtime missing
+#### Error: Visual C++ Runtime missing
+
+<img width="558" height="261" alt="image" src="https://github.com/user-attachments/assets/8e08b46a-86cd-4b9e-9f9d-9db95c860223" />
 
 Heroic tries to autoinstall the `vcrun2022` package with Winetricks, but if you don't have the correct setup for it, it will fail. Make sure this is configured properly before running the game https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Using-Heroic-on-a-Mac-computer#winetricks-setup
 
 If you are still having issues with Visual C++ runtime, read https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Installing-Visual-C---Runtime
 
 #### AMD driver warning
+
+<img width="561" height="338" alt="image" src="https://github.com/user-attachments/assets/c0b92276-7891-4d6e-9a96-ec97abeae9cb" />
 
 This can be ignored, it's not a real problem. Apple's GPU is incorrectly detected as problematic but it works just fine.
 
@@ -94,3 +98,11 @@ When using the Game Porting Toolkit 3, you have to disable the MSync and ESync o
 #### "Failed to initialize Directx 12. Graphics drivers may require an update, or graphics adapter may not be supported" error
 
 When using Crossover, if you get this warning, try creating a Windows 10 bottle instead of a Windows 11 bottle.
+
+#### Error: "Failed to open file descriptor ....Phoenix.uproject"
+
+<img width="481" height="211" alt="image" src="https://github.com/user-attachments/assets/82e99ac3-9820-4610-99a8-e818d0240529" />
+
+This seems to only happen when the game is installed in an external driver. Currently, the only workaround I know to avoid this is to install the game in an internal drive.
+
+Since you are here, it means you already installed the game, so you can move it to another drive using the `Move` option in the 3-dots menu.
