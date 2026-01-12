@@ -40,7 +40,7 @@ This is the most powerful version of the pack, it gets more frequent updates, it
 
 ### Others
 
-There are more tools like Kegworks that are not yet compatible with Heroic (at the moment of writing this page)
+There are more tools like Sikarugir that are not yet compatible with Heroic (at the moment of writing this page)
 
 ## Will "my game" work?
 
