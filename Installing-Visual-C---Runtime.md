@@ -49,6 +49,8 @@ For these tools, the same options that are available for Linux can be used: with
 
 Note that, to use the `winetricks` options, you have to make sure you have the correct dependencies of winetricks installed, check https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Using-Heroic-on-a-Mac-computer#winetricks-setup
 
+IMPORTANT: Installing the Visual C++ Runtime with the latest stable GPTK3.0 seems to be broken, use beta5 to install it.
+
 ## Windows
 
 In general, Heroic prompts to install the latest C++ Runtime at boot if it detects it's not installed, but, if needed, the files can be downloaded and installed manually:
