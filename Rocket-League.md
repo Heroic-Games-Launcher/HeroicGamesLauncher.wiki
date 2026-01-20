@@ -9,7 +9,7 @@ To use bakkesmod, follow these instructions:
 1) Download Rocket League normally on Heroic and run it once
 2) Download Bakkesmod installer from [the official website](https://bakkesmod.com/download.php)
 3) Close the game, and run the installer in the same wine prefix as the rocket league, without creating a desktop shortcut or anything. Go to the game's settings in Heroic > Wine tab > click the "Run EXE in Prefix" button > select the installer
-4) Create a `run_with_bakkesmod.bat` text file with the following content:
+4) Create a `run_with_bakkesmod.bat` text file inside the game installation directory with the following content:
 ```
 @echo off
 
