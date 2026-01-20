@@ -25,3 +25,9 @@ The EGS build of Infinity Nikki currently does work SteamOS running on the Steam
 # Wuthering Waves (Linux)
 
 The [Steam version](https://store.steampowered.com/app/3513350/Wuthering_Waves/) includes a note stating "We're working to resolve Wuthering Waves' compatibility with STEAM DECK and will share updates in the community. Thanks for your understanding!"
+
+# Arknights: Endfield (Linux)
+
+The game works using DW-Proton which can be installed using ProtonPlus https://github.com/Vysp3r/protonplus
+
+<img width="803" height="113" alt="image" src="https://github.com/user-attachments/assets/90251686-b503-45bf-90f8-e90221196470" />
