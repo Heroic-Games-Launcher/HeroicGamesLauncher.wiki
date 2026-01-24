@@ -38,3 +38,4 @@ Here are all the character's names that were used so far:
 * 2.15 Emeth
 * 2.16 Scopper Gaban
 * 2.17 Cutty Flam Franky
+* 2.18 Waterfall Beard Jorul
