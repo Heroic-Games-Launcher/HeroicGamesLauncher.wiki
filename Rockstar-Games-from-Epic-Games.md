@@ -37,7 +37,7 @@ On Mac, the Enhanced version of the game currently does not work.
 
 To run GTAV or RDR2 on Mac, neither the free `wine-crossover` wine nor the game porting toolkit that can be installed with Heroic work.
 
-The only option that works on Mac is to use the commercial version of [Crossover](https://www.codeweavers.com).
+The only option that works on Mac is to use the commercial version of [Crossover](https://www.codeweavers.com). Using a Windows 10 bottle seems to work the best.
 
 ## GTAV Online
 
