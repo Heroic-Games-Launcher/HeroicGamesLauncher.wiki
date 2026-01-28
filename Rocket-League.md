@@ -47,6 +47,7 @@ This is a known issue with DXVK when using Wine-Crossover and Wine-Staging. Ther
 Quote from Gcenx:
 
 > Upstream wine and the foss packages including game-porting-toolkit don’t have the required hack to gain access to the system Mic
+>
 > CrossOver-25 and later are able to required Mic access
 
 So the only solution to get the microphone working is using the paid Crossover.
