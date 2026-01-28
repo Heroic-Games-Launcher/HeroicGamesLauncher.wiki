@@ -42,6 +42,15 @@ If you own the commercial Crossover, you can use it with any chip and it will wo
 
 This is a known issue with DXVK when using Wine-Crossover and Wine-Staging. There's not solution when using those compatibility layer, the alternatives are: the commercial Crossover if you are on an Intel chip, or either the commercial Crossover or the Game Porting Toolkit if you are on an Apple Silicon (M chip).
 
+### Microphone not working
+
+Quote from Gcenx:
+
+> Upstream wine and the foss packages including game-porting-toolkit don’t have the required hack to gain access to the system Mic
+> CrossOver-25 and later are able to required Mic access
+
+So the only solution to get the microphone working is using the paid Crossover.
+
 ### Bakkesmod
 
 On Mac, the only way to run Bakkesmod is with the commercial/paid Crossover. It does NOT work with any other compatibility layer (wine-crossover/gptk/wine-staging).
