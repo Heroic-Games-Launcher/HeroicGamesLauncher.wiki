@@ -40,7 +40,7 @@ If you own the commercial Crossover, you can use it with any chip and it will wo
 
 ### Missing name plates
 
-This is a known issue with DXVK when using Wine-Crossover and Wine-Staging. There's not solution when using those compatibility layer, the alternatives are: the commercial Crossover if you are on an Intel chip, or either the commercial Crossover or the Game Porting Toolkit if you are on an Apple Silicon (M chip).
+This is a known issue with DXVK when using Wine-Crossover and Wine-Staging. There's not solution when using those compatibility layer, the alternatives are: the commercial Crossover if you are on an Intel chip, or either the commercial Crossover, the Game Porting Toolkit, or WineStaging (with DXMT) if you are on an Apple Silicon (M chip).
 
 ### Microphone not working
 
