@@ -54,9 +54,7 @@ So the only solution to get the microphone working is using the paid Crossover.
 
 ### Bakkesmod
 
-On Mac, the only way to run Bakkesmod is with the commercial/paid Crossover. It does NOT work with any other compatibility layer (wine-crossover/gptk/wine-staging).
-
-Once you have Crossover installed, follow these steps:
+#### With the paid Crossover
 
 https://www.youtube.com/watch?v=7Y0aC72Em88
 
@@ -92,3 +90,9 @@ Make sure this is a plain text file, that it is NOT a rich text file.
 6) Run the game through Heroic
 7) Disable safe mode in Bakkesmod. It might complain about a dll, you can ignore that, and when it asks to inject say yes
 8) To add plugins, locate the Bakkesmod folder in the same wine prefix as before and drag them like you'd do on windows. You can use the 3-dots menu > Browse Wine Prefix button to open the prefix folder
+
+#### With Game-Porting-Toolkit
+
+There are no reports of it working, if you get it working please share steps on Discord. Some known possible issues:
+- GPTK reports windows 7, so the windows 7 executable of bakkesmod would be needed https://bakkesmod.com/windows7.php
+- GPTK3.0 fails to install the Visual C++ Runtime, GPTK3.0beta5 might be needed (even with GPTK3.0beta5, the injector fails to inject the mod complaining about vcrun possibly missing)
