@@ -96,3 +96,7 @@ Make sure this is a plain text file, that it is NOT a rich text file.
 There are no reports of it working, if you get it working please share steps on Discord. Some known possible issues:
 - GPTK reports windows 7, so the windows 7 executable of bakkesmod would be needed https://bakkesmod.com/windows7.php
 - GPTK3.0 fails to install the Visual C++ Runtime, GPTK3.0beta5 might be needed (even with GPTK3.0beta5, the injector fails to inject the mod complaining about vcrun possibly missing)
+
+### Can't ALT-TAB out of the game
+
+You can try changing the video mode to either borderless or windowed. Seems to not be an issue with the paid Crossover.
