@@ -31,3 +31,5 @@ The [Steam version](https://store.steampowered.com/app/3513350/Wuthering_Waves/)
 The game works using DW-Proton which can be installed using ProtonPlus https://github.com/Vysp3r/protonplus
 
 <img width="803" height="113" alt="image" src="https://github.com/user-attachments/assets/90251686-b503-45bf-90f8-e90221196470" />
+
+Also `Ntsync` seems to be needed for the game to not crash constantly. You need a kernel version that supports ntsync and it will be enabled by default when available.
