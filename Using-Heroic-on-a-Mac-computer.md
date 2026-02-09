@@ -90,3 +90,9 @@ zenity not installed! Winetricks might fail to install some packages or even ope
 - `cabextract` is needed to install important known-fixes packages like `d3dcompiler`, the easiest way to get it installed is through Homebrew, we recommend [installing Homebrew](https://brew.sh) and then [installing the cabextract package](https://formulae.brew.sh/formula/cabextract#default).
 - `zenity` is needed to run the GUI interface of winetricks, you can ignore it for the known-fixes to work but you might want it if you want to manually play around with things heroic does not provide easy access to, you can install it with Homebrew running `brew install zenity`
 - TODO: `7z` can also be installed with Homebrew, but the message never goes aways, it's something to investigate more and update this page as needed
+
+## Wired Xbox controller not working with GPTK
+
+This is a known issue with the Game Porting Toolkit, there's no workaround for that.
+
+You can either use it wireless, or use a different type of controller if you need it wired.
