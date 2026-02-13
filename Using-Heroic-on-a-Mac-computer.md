@@ -93,9 +93,7 @@ zenity not installed! Winetricks might fail to install some packages or even ope
 
 ## Wired Xbox controller not working with GPTK
 
-This is a known issue with the Game Porting Toolkit, there's no workaround for that.
-
-You can either use it wireless, or use a different type of controller if you need it wired.
+This is a known issue with the Game Porting Toolkit before version 3.0.2. The easiest solution is to update your GPTK version, other options include switching to something else like Crossover, using the controller wireless, and using a different type of controller that is not Xbox.
 
 ## Incorrect report of available empty space (Not enough space error when installing games)
 
