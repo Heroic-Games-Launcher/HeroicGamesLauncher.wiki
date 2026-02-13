@@ -49,7 +49,7 @@ For these tools, the same options that are available for Linux can be used: with
 
 Note that, to use the `winetricks` options, you have to make sure you have the correct dependencies of winetricks installed, check https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Using-Heroic-on-a-Mac-computer#winetricks-setup
 
-IMPORTANT: Installing the Visual C++ Runtime with the latest stable GPTK3.0 seems to be broken, use beta5 to install it.
+IMPORTANT: Installing the Visual C++ Runtime with the latest stable GPTK3.0 seems to be broken, use version 3.0.1 or newer.
 
 ## Windows
 
