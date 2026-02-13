@@ -96,3 +96,10 @@ zenity not installed! Winetricks might fail to install some packages or even ope
 This is a known issue with the Game Porting Toolkit, there's no workaround for that.
 
 You can either use it wireless, or use a different type of controller if you need it wired.
+
+## Incorrect report of available empty space (Not enough space error when installing games)
+
+This seems to be related to Time Machine and how it reports empty space in tools like Finder versus what the `df` command returns (that we use in Heroic https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/issues/3178).
+
+The current known solution for this is to disable or cleanup old Time Machine snapshots.
+
