@@ -91,6 +91,8 @@ zenity not installed! Winetricks might fail to install some packages or even ope
 - `zenity` is needed to run the GUI interface of winetricks, you can ignore it for the known-fixes to work but you might want it if you want to manually play around with things heroic does not provide easy access to, you can install it with Homebrew running `brew install zenity`
 - `7z` can also be installed with Homebrew with `brew install 7zip`, but it only adds the `7zz` command. After that, check where the `7zz` command is with `which 7zz` and create a symlink for `7z` with `sudo ln -s /path_from_which/7zz /path_from_which/7z` so it allows using `7z` as a command too.
 
+> Note these dependencies can also be installed using [MacPorts](https://ports.macports.org/port/cabextract/), and that will work in Heroic after [this is merged](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/pull/5353).
+
 ## Wired Xbox controller not working with GPTK
 
 This is a known issue with the Game Porting Toolkit before version 3.0.2. The easiest solution is to update your GPTK version, other options include switching to something else like Crossover, using the controller wireless, and using a different type of controller that is not Xbox.
