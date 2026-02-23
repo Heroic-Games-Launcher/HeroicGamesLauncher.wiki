@@ -29,7 +29,7 @@ After that, the game can be installed (though Online mode will still not work).
 
 ## GTA V Enhanced Edition
 
-On Linux, you'll need GE-Proton9-27 or newer. It's recommended to use the latest available version.
+On Linux, you'll need GE-Proton9-27 or newer. It seems to fail with 10-31 and 10-32, use 10-30 if it fails to open the Rockstar Launcher.
 
 On Mac, the Enhanced version of the game currently does not work.
 
