@@ -45,3 +45,11 @@ This page collects a few frequently asked customizations.
 ```
 
 Replace the `200px` with values.
+
+## Hide `New version available!` badge in library
+
+```css
+.gameCardUpdateBadge {
+  display: none;
+}
+```
