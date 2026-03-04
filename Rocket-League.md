@@ -13,15 +13,13 @@ To use bakkesmod, follow these instructions:
 ```
 @echo off
 
-set RL_PATH="Z:\home\<your user name here>\Games\Heroic\rocketleague\Binaries\Win64"
-
 echo Launching BakkesMod...
 C:
 cd "C:\Program Files\BakkesMod"
 start BakkesMod.exe
-echo BakkesMod started, starting Rocket League: %RL_PATH%
+echo BakkesMod started, starting Rocket League
 Z:
-cd %RL_PATH%
+cd Z:\home\<your user name here>\Games\Heroic\rocketleague\Binaries\Win64
 RocketLeague.exe %*
 ```
 
@@ -72,15 +70,13 @@ Steps are similar to linux steps but a tiny bit different:
 ```
 @echo off
 
-set RL_PATH="Z:\Users\<your mac user name here>\Games\Heroic\rocketleague\Binaries\Win64"
-
 echo Launching BakkesMod...
 C:
 cd "C:\Program Files\BakkesMod"
 start BakkesMod.exe
-echo BakkesMod started, starting Rocket League: %RL_PATH%
+echo BakkesMod started, starting Rocket League
 Z:
-cd %RL_PATH%
+cd Z:\Users\<your mac user name here>\Games\Heroic\rocketleague\Binaries\Win64
 RocketLeague.exe %*
 ```
 
