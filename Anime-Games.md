@@ -10,11 +10,11 @@ Since around April 2023, Genshin Impact has been playable in Linux. As of HoyoPl
 
 Use https://github.com/yaagl/yet-another-anime-game-launcher instead
 
-# Zenless Zen Zero (Linux)
+# Zenless Zone Zero (Linux)
 
-Zenless Zen Zero does not have the same anticheat restrictions as Genshin Impact. You can follow the above directions above if you prefer to use stock Proton. Otherwise, you can run HoyoPlay Launcher and the game with GE-Proton10-x with umu enabled.
+Zenless Zone Zero does not have the same anticheat restrictions as Genshin Impact. You can follow the above directions above if you prefer to use stock Proton. Otherwise, you can run HoyoPlay Launcher and the game with GE-Proton10-x with umu enabled.
 
-# Zenless Zen Zero (macOS)
+# Zenless Zone Zero (macOS)
 
 Use https://github.com/yaagl/yet-another-anime-game-launcher instead
 
