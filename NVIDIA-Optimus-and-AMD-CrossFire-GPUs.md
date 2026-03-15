@@ -50,6 +50,8 @@ From: https://www.nvidia.com/en-us/geforce/technologies/optimus/supported-gpus/
 
 From: https://graphicscardhub.com/amd-crossfire/ and https://ccm.net/computing/hardware/2447-amd-crossfire-compatibility-chart/ (this links to a now non-existent official AMD list)
 
+> Note that this list might not be complete, as there's no official AMD source available
+
 - Radeon RX Vega 64
 - Radeon RX Vega 56
 - Radeon RX 590
