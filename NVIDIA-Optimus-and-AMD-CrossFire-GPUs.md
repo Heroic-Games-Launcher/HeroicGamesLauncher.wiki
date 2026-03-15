@@ -2,7 +2,7 @@ On system with hybrid graphic cards (NVIDIA Optimus and AMD CrossFire), some gam
 
 ## DirectX games
 
-When running a DirectX game, DXVK is used and it can [already automatically detect](https://github.com/doitsujin/dxvk/blob/master/src/dxvk/dxvk_instance.cpp#L322) the correct GPU to use. There's no need to change any setting in Heroic (the setting in the Advanced tab to force the use of these GPUs must be turned OFF).
+When running a DirectX game, DXVK is used and it can [already automatically detect](https://github.com/doitsujin/dxvk/blob/master/src/dxvk/dxvk_instance.cpp#L322) the correct GPU to use. There's no need to change any setting in Heroic (the setting in the `Other` tab to force the use of these GPUs must be turned OFF).
 
 ## OpenGL games
 
@@ -10,7 +10,7 @@ OpenGL cannot reliably detect the correct GPU to use, and in these cases it is i
 
 ## How to enable
 
-A configuration can be found in the game's setting dialog > Advanced tab > "Force use of NVIDIA Optimus or AMD CrossFire GPU".
+A configuration can be found in the game's setting dialog > `Other` tab > "Force use of NVIDIA Optimus or AMD CrossFire GPU".
 
 ## List of GPUs that may need this
 
