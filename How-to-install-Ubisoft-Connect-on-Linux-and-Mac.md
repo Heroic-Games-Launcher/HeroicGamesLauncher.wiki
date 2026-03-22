@@ -1,19 +1,12 @@
-<details>
-  <summary>Old updates</summary>
-> On February 1st 2023, Ubisoft updated the launcher and now it's broken on Linux (and Mac) https://www.gamingonlinux.com/2023/02/ubisoft-broke-their-games-on-linux-desktop-and-steam-deck/
-
-> On February 3rd 2023, seems like latest Proton versions (Proton Experimental and Proton 7.0-6) fix the issue (not in Wine-GE/Proton-GE yet)
-
-> On February 2nd 2023, GE released Wine-GE 7-37 and Proton-GE 7-49 with the patch from Proton
-
-> UbisoftConnect can be installed but will fail to start on MacOS until crossover or wine-staging includes the fix from Proton
-
-> # On August 2023, Ubisoft Connect was updated and broke again with Wine. Proton experimental, Wine-GE-Proton8-13 or Proton-GE-Proton8-11 are required for Ubisoft games to work.
-</details>
-
 # Wine/Proton/Crossover note:
 
-On Linux, use the latest GE-Proton if possible. on MacOS, use the latest commercial Crossover version (GPTK can't run Ubisoft Connect).
+## Linux
+
+On Linux, use the latest GE-Proton if possible.
+
+## MacOS
+
+On MacOS, you MUST use the latest commercial/paid Crossover version (neither wine-crossover, wine-staging nor game-porting-toolkit can run Ubisoft Connect).
 
 
 ***
