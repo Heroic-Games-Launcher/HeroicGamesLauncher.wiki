@@ -100,3 +100,22 @@ There are no reports of it working, if you get it working please share steps on 
 ### Can't ALT-TAB out of the game
 
 You can try changing the video mode to either borderless or windowed. Seems to not be an issue with the paid Crossover.
+
+### Stuck in Press Any Key screen when game opens
+
+This usually means the game is waiting for the user to accept the EULA terms.
+
+A browser windows should pop-up outside of the game for the user to read and accept the terms.
+
+If this window does not show up, try some of these possible soliutions:
+- A user reported that configuring Whisky make the browser window pop-up (whisky is not recommended as it's abandoned, but can be used just to accept the terms and then change back to GPTK/Wine-Staging/Crossover)
+- Change the default web browser of the OS: either install a new browser if you currently have Safari as the default, or reconfigure Safari as the default if you have an alternative browser set
+- The last option would be to run the game in another machine with linux/windows and accept the terms there
+
+### Anticheat
+
+Psyonix announced they will add EAC to the game in April 2026. **This means the game will completely stop working on MacOS, there's no way to get it to work as there's no way to bypass EAC.**
+
+Mac users will have ONLY these alternatives:
+- if you have an Intel mac, you can install windows on it or use a streaming service like GeForce Now
+- if you have an Apple Silicon mac, you cannot install windows, in this case the only option is a streaming service
