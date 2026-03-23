@@ -1,4 +1,4 @@
-On system with hybrid graphic cards (using NVIDIA Optimus and AMD Dynamic Switchable Graphics), some games may fail to detect the dedicated graphics card and use the integrated GPU incorrectly on Linux.
+On system with hybrid graphic cards (using NVIDIA Optimus/Prime and AMD Dynamic Switchable Graphics), some games may fail to detect the dedicated graphics card and use the integrated GPU incorrectly on Linux.
 
 ## DirectX games
 
