@@ -1,4 +1,4 @@
-On system with hybrid graphic cards (NVIDIA Optimus and AMD CrossFire), some games may fail to detect the dedicated graphics card and use the integrated GPU incorrectly on Linux.
+On system with hybrid graphic cards (using NVIDIA Optimus and AMD Dynamic Switchable Graphics), some games may fail to detect the dedicated graphics card and use the integrated GPU incorrectly on Linux.
 
 ## DirectX games
 
@@ -10,4 +10,4 @@ OpenGL and Vulkan cannot reliably detect the correct GPU to use, and in these ca
 
 ## How to enable
 
-A configuration can be found in the game's setting dialog > `Other` tab > "Force use of NVIDIA Optimus or AMD CrossFire GPU".
+A configuration can be found in the game's setting dialog > `Other` tab > "Force use of NVIDIA Optimus or AMD Dynamic Switchable Graphics GPU".
