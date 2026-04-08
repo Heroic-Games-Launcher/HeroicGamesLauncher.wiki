@@ -71,6 +71,17 @@ There are 2 solutions for the problem
 
 Based on [this GOG forum post](https://www.gog.com/forum/heroes_of_might_and_magic_series/if_you_cant_get_homm3_to_work_after_the_latest_update_on_linux_with_wine_read_this/post3).
 
+### Warhammer: Shadow of the Horned Rat
+
+------
+
+The game uses the `RUBOCOPY` command during setup but this is not implemented by Wine, so some files must be copied manually for this game to work.
+
+1. Run the game once so the prefix is created, it will fail to open
+2. Look for the `gogdlConfig/heroic_gogdl/gog-support/1433929853/1433929853` folder inside Heroic's config folder (check https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Removing-Uninstalling-Heroic-Games-Launcher to find the correct path for your system)
+3. Copy the content of the `sys32` folder in the `drive_c/windows/system32` and `drive_c/windows/syswow64` folders inside the game's prefix
+4. Now the game should run
+
 ### Hogwarts Legacy on MacOS
 
 ------
