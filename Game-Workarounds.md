@@ -75,7 +75,7 @@ Based on [this GOG forum post](https://www.gog.com/forum/heroes_of_might_and_mag
 
 ------
 
-The game uses the `RUBOCOPY` command during setup but this is not implemented by Wine, so some files must be copied manually for this game to work.
+The game uses the `ROBOCOPY` command during setup but this is not implemented by Wine, so some files must be copied manually for this game to work.
 
 1. Run the game once so the prefix is created, it will fail to open
 2. Look for the `gogdlConfig/heroic_gogdl/gog-support/1433929853/1433929853` folder inside Heroic's config folder (check https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Removing-Uninstalling-Heroic-Games-Launcher to find the correct path for your system)
