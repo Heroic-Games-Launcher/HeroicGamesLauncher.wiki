@@ -117,3 +117,10 @@ When using Crossover, if you get this warning, try creating a Windows 10 bottle 
 This seems to only happen when the game is installed in an external driver. Currently, the only workaround I know to avoid this is to install the game in an internal drive.
 
 Since you are here, it means you already installed the game, so you can move it to another drive using the `Move` option in the 3-dots menu.
+
+### EA App games
+
+------
+
+For MacOS games, check https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/EA-Games-on-Mac
+For Linux games, check https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/How-to-install-EA-Games-on-Linux
