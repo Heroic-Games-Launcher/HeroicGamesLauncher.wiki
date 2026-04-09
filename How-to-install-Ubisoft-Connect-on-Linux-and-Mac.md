@@ -9,6 +9,8 @@ On Linux, use the latest GE-Proton if possible.
 On MacOS, you MUST use the latest commercial/paid Crossover version (neither wine-crossover, wine-staging nor game-porting-toolkit can run Ubisoft Connect).
 
 
+## IMPORTANT: Heroic 2.20 has a bug that won't install Ubisoft games when clicking the Install button. Use Option 1 below to install games through the Ubisoft Connect launcher, or rollback to an older version of Heroic to install Ubisoft games directly from Heroic's library.
+
 ***
 
 
