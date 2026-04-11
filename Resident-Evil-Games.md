@@ -2,7 +2,7 @@
 
 ### Exit Game
 
-The game does not have an "Exit" option, click F9 twice to exit.
+The game does not have an "Exit" option, press F9 twice to exit.
 
 ### Graphics Device Error and Videos all black
 
@@ -52,7 +52,7 @@ Note that Wine Staging will only show the top-left quadrant of the game, clipped
 
 ### Exit Game
 
-The game does not have an "Exit" option, click F9 twice to exit.
+The game does not have an "Exit" option, press F9 twice to exit.
 
 ### Game does not scale to full screen
 
@@ -60,7 +60,7 @@ If the game looks small centered in the screen, add the `WINEDLLOVERRIDES="ddraw
 
 ### Failed to initialize DirectX on MacOS
 
-On MacOS the game seems to work fine with either Wine-Crossover-Latest and Wine-Staging with DXVK, but needs the `WINEDLLOVERRIDES="ddraw=n,b"` to solve a filed to initialize DirectX crash.
+On MacOS the game seems to work fine with either Wine-Crossover-Latest and Wine-Staging, but needs the `WINEDLLOVERRIDES="ddraw=n,b"` to solve a filed to initialize DirectX crash.
 
 ## Resident Evil 3 from GOG
 
