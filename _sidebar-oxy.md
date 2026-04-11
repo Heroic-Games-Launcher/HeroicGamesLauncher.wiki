@@ -31,6 +31,7 @@
   + [Anime Games](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Anime-Games)
   + [Marvel Rivals](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Marvel-Rivals)
   + [Rocket League](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Rocket-League)
+  + [Resident Evil Games](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Resident-Evil-Games)
 * Contributing
   * [Contributing](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Contributing)
   * [Translations](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Translations)
