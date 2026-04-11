@@ -103,3 +103,6 @@ This seems to be related to Time Machine and how it reports empty space in tools
 
 The current known solution for this is to disable or cleanup old Time Machine snapshots.
 
+## Running Steam for Windows
+
+Read https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Installing-Steam-for-Windows-on-MacOS
