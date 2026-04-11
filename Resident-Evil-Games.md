@@ -10,7 +10,7 @@ The game has these 2 issues in both Linux and Mac. At the moment of writing this
 
 #### Linux
 
-- Option 1: Use Proton Experimental to fix the videos, add the `WINEDLLOVERRIDES="ddraw=n,b"` env variable to fix the Graphics Device Error
+- Option 1: Use Proton Experimental to fix the videos, add the `WINEDLLOVERRIDES="ddraw=n,b"` env variable to fix the Graphics Device Error (You have to enable Steam protons in General Settings > Advanced > `Allow using Valve Proton builds to run games`)
 - Option 2: Use GE-Proton or proton-cachyos without proton fixes by adding the `PROTONFIXES_DISABLE=1` env variable. This fixes both issues but videos use only the top-left quadrant of the screen
 - Option 3: Use GE-Proton or proton-cachyos, get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this environment variable `WINEDLLOVERRIDES="mciavi32=n,b"`. This fixes both issues and videos play properly fullscreen
 
@@ -23,7 +23,7 @@ Extra notes:
   For legal reasons, we cannot distribute this file, but you can get it from the official Windows ISO.
 
   - Download a Windows ISO from Microsoft's website
-  - Install `wimtools` (the command will depend on your distro, like `sudo apt install wimtools`)
+  - Install `wimtools` or `wimlib` (the command will depend on your distro, like `sudo apt install wimtools`, the tool is `wimlib` on Arch distros)
   - Mount the ISO (the command will depend on your distro, like `sudo mount -o loop Win11.iso /mnt`)
   - Extract the file `wimextract /mnt/sources/install.wim 1 Windows/SysWOW64/mciavi32.dll`
   - You should have the `mciavi32.dll` in the current directory to follow Option 3 instructions
