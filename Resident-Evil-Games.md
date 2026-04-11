@@ -54,13 +54,13 @@ Note that Wine Staging will only show the top-left quadrant of the game, clipped
 
 The game does not have an "Exit" option, press F9 twice to exit.
 
-### Game does not scale to full screen
+### Game does not scale to full screen on Linux
 
 If the game looks small centered in the screen, add the `WINEDLLOVERRIDES="ddraw=n,b"` [environment variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables).
 
 ### Failed to initialize DirectX on MacOS
 
-On MacOS the game seems to work fine with either Wine-Crossover-Latest and Wine-Staging, but needs the `WINEDLLOVERRIDES="ddraw=n,b"` to solve a filed to initialize DirectX crash.
+On MacOS the game seems to work fine with either Wine-Crossover-Latest and Wine-Staging, but needs the `WINEDLLOVERRIDES="ddraw=n,b"` to solve a failed to initialize DirectX crash.
 
 ## Resident Evil 3 from GOG
 
