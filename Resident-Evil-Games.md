@@ -57,3 +57,7 @@ The game does not have an "Exit" option, click F9 twice to exit.
 ### Game does not scale to full screen
 
 If the game looks small centered in the screen, add the `WINEDLLOVERRIDE="ddraw=n,b"` environment variable.
+
+### Failed to initialize DirectX on MacOS
+
+On MacOS the game seems to work fine with either Wine-Crossover-Latest and Wine-Staging with DXVK, but needs the `WINEDLLOVERRIDE="ddraw=n,b"` to solve a filed to initialize DirectX crash.
