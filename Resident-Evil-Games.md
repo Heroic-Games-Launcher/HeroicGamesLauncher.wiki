@@ -1,0 +1,49 @@
+## Resident Evil from GOG
+
+### Exit Game
+
+The game does not have an "Exit" option, click F9 twice to exit.
+
+### Graphics Device Error and Videos all black
+
+The game has these 2 issues in both Linux and Mac. At the moment of writing this page (2026-04-10) these are the workarounds:
+
+#### Linux
+
+- Option 1: Use Proton Experimental to fix the videos, add the `WINEDLLOVERRIDES="ddraw=n,b"` env variable to fix the Graphics Device Error
+- Option 2: Use GE-Proton or proton-cachyos without proton fixes by adding the `PROTONFIXES_DISABLE=1` env variable. This fixes both issues but videos use only the top-left quadrant of the screen
+- Option 3: Use GE-Proton or proton-cachyos, get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this environment variable `WINEDLLOVERRIDES="mciavi32=n,b"`. This fixes both issues and videos play properly fullscreen
+
+Extra notes:
+- eventually, GE-Proton and proton-cachyos will include the fix from proton experimental and they will work out of the box with no env variables needed
+- for option 3, if you don't have a Windows machine, you can extract the mciavi32.dll file from a Windows install ISO, check below for the steps
+
+<details>
+  <summary>Extract DLL from Windows ISO</summary>
+  For legal reasons, we cannot distribute this file, but you can get it from the official Windows ISO.
+
+  - Download a Windows ISO from Microsoft's website
+  - Install `wimtools` (the command will depend on your distro, like `sudo apt install wimtools`)
+  - Mount the ISO (the command will depend on your distro, like `sudo mount -o loop Win11.iso /mnt`)
+  - Extract the file `wimextract /mnt/sources/install.wim 1 Windows/SysWOW64/mciavi32.dll`
+  - You should have the `mciavi32.dll` in the current directory to follow Option 3 instructions
+</details>
+
+#### MacOS
+
+For MacOS, the best result I got was using Wine-Crossover-latest and adding wine dll override for the `mciavi32.dll` file. Get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this environment variable `WINEDLLOVERRIDES="ddraw,mciavi32=n,b"`. The `ddraw` override is needed to fix the Graphics Device error, the `mciavi32` iveride is needed to fix the black videos.
+
+If you don't have a windows installation to get the DLL from, expand the next details:
+
+<details>
+  <summary>Extract DLL from Windows ISO</summary>
+  For legal reasons, we cannot distribute this file, but you can get it from the official Windows ISO.
+
+  - Download a Windows ISO from Microsoft's website
+  - Install `wimlib` (`brew install wimlib`)
+  - Mount the ISO (`hdiutil mount Win11.iso`)
+  - Extract the file `wimextract /Volumes/<ISO_NAME>/sources/install.wim 1 Windows/SysWOW64/mciavi32.dll`
+  - You should have the `mciavi32.dll` in the current directory to follow the instructions
+</details>
+
+Note that Wine Staging will only show the top-left quadrant of the game, clipped, I couldn't fix this. The commercial Crossover and GPTK won't even run the game. Wine-Crossover-latest seems like the best option.
