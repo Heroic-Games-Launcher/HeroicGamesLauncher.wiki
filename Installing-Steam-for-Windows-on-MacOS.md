@@ -2,7 +2,7 @@ IMPORTANT: This guide is written on 2026-04-10, Steam working or not with Wine-S
 
 IMPORTANT 2: This guide has instructions to install Steam for Windows on MacOS. The fact that Steam works does not mean that any game from Steam will work and, given that it can only be used with Wine-Staging, if a game does not work there's really not much that can be done to troubleshoot it.
 
-IMPORTANT 3: If you own the commercial/paid Crossover, we recommend using that instead of Wine-Staging + DXMT
+IMPORTANT 3: If you own the [commercial/paid Crossover](https://www.codeweavers.com), we recommend using that instead of Wine-Staging + DXMT
 
 ## Requirements
 
@@ -33,5 +33,5 @@ Now you can run the Steam app from your library.
 
 ### Alternatives
 
-- As mentioned above, if you own Crossover, we recommend using that instead of Wine Staging + DXMT. Crossover will probably ensure that Steam works properly with it.
+- As mentioned above, if you own [Crossover](https://www.codeweavers.com) (not to be confused with the free Wine-Crossover in Heroic), we recommend using that instead of Wine Staging + DXMT. Crossover will probably ensure that Steam works properly with it.
 - [Sikarugir](https://github.com/Sikarugir-App/Sikarugir) is another free alternative that should run Steam just fine. Check their repo and their Discord for support.
