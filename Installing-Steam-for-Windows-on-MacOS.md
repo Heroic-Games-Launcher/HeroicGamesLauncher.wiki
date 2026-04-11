@@ -6,10 +6,10 @@ IMPORTANT 3: If you own the [commercial/paid Crossover](https://www.codeweavers.
 
 ## Requirements
 
-- This will only work on Apple Silicon chips (M chips, NOT Intel) because it needs Wine-Staging + DXMT
+- This will only work on Apple Silicon chips (M chips, NOT Intel -read below-) because Wine-Staging + DXMT only works on M chips
 - The SteamSetup.exe installer from https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe
 
-> Note that, technically, Steam also works with Wine-Staging with DXVK (without DXMT) and it means it will also work on Intel Mac using this, but DXVK is known to have rendering issues with many invisible elements (backgrounds, characters, UI, etc). So it might only be usable for some games. There's no fix for invisible elements.
+> Note that, technically, Steam also works with Wine-Staging with DXVK (without DXMT) and it means it will also work on Intel Macs using this, but DXVK is known to have rendering issues with many invisible elements (backgrounds, characters, UI, etc). So it might only be usable for some games. There's no fix for invisible elements.
 
 > If you need, for any reason, DXVK for a game, we recommend installing Steam twice, once with DXVK and once with DXMT. DO NOT CHANGE the wine version to use DXVK/DXMT, this can break the prefix with the current implementation of Heroic (this can change in the future but it's not possible right now)
 
