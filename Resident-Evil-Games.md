@@ -47,3 +47,13 @@ If you don't have a windows installation to get the DLL from, expand the next de
 </details>
 
 Note that Wine Staging will only show the top-left quadrant of the game, clipped, I couldn't fix this. The commercial Crossover and GPTK won't even run the game. Wine-Crossover-latest seems like the best option.
+
+## Resident Evil 2 from GOG
+
+### Exit Game
+
+The game does not have an "Exit" option, click F9 twice to exit.
+
+### Game does not scale to full screen
+
+If the game looks small centered in the screen, add the `WINEDLLOVERRIDE="ddraw=n,b"` environment variable.
