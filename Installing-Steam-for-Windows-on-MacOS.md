@@ -30,6 +30,7 @@ Now you can run the Steam app from your library.
 - In order to install and run Steam games, you'll have to first launch the Steam launcher and install/launch games with it (if someone finds the right way to add the Steam games to the library, this guide can be updated)
 - Because this is using Wine-Staging + DXMT, it means that only games that work with this Wine version and DX tool will work. DO NOT change the wine version (don't change to GPTK or Wine-Crossover or Whisky, none) or you might break your Steam installation.
 - Heroic DOES NOT have a button to install Steam automatically, we had one before and it broke and it was a problem for a long time, for now we'll have this guide and if it proves stable enough maybe this can be automated in the future again in Heroic.
+- When closing Steam, it shows an error message, no idea how to prevent that.
 
 ### Alternatives
 
