@@ -10,9 +10,9 @@ The game has these 2 issues in both Linux and Mac. At the moment of writing this
 
 #### Linux
 
-- Option 1: Use Proton Experimental to fix the videos, add the `WINEDLLOVERRIDES="ddraw=n,b"` env variable to fix the Graphics Device Error (You have to enable Steam protons in General Settings > Advanced > `Allow using Valve Proton builds to run games`)
-- Option 2: Use GE-Proton or proton-cachyos without proton fixes by adding the `PROTONFIXES_DISABLE=1` env variable. This fixes both issues but videos use only the top-left quadrant of the screen
-- Option 3: Use GE-Proton or proton-cachyos, get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this environment variable `WINEDLLOVERRIDES="mciavi32=n,b"`. This fixes both issues and videos play properly fullscreen
+- Option 1: Use Proton Experimental to fix the videos, add the `WINEDLLOVERRIDES="ddraw=n,b"` [env variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables) to fix the Graphics Device Error (You have to enable Steam protons in General Settings > Advanced > `Allow using Valve Proton builds to run games`)
+- Option 2: Use GE-Proton or proton-cachyos without proton fixes by adding the `PROTONFIXES_DISABLE=1` [env variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables). This fixes both issues but videos use only the top-left quadrant of the screen
+- Option 3: Use GE-Proton or proton-cachyos, get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this [environment variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables) `WINEDLLOVERRIDES="mciavi32=n,b"`. This fixes both issues and videos play properly fullscreen
 
 Extra notes:
 - eventually, GE-Proton and proton-cachyos will include the fix from proton experimental and they will work out of the box with no env variables needed
@@ -31,7 +31,7 @@ Extra notes:
 
 #### MacOS
 
-For MacOS, the best result I got was using Wine-Crossover-latest and adding wine dll override for the `mciavi32.dll` file. Get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this environment variable `WINEDLLOVERRIDES="ddraw,mciavi32=n,b"`. The `ddraw` override is needed to fix the Graphics Device error, the `mciavi32` iveride is needed to fix the black videos.
+For MacOS, the best result I got was using Wine-Crossover-latest and adding wine dll override for the `mciavi32.dll` file. Get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this [environment variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables) `WINEDLLOVERRIDES="ddraw,mciavi32=n,b"`. The `ddraw` override is needed to fix the Graphics Device error, the `mciavi32` iveride is needed to fix the black videos.
 
 If you don't have a windows installation to get the DLL from, expand the next details:
 
@@ -56,8 +56,22 @@ The game does not have an "Exit" option, click F9 twice to exit.
 
 ### Game does not scale to full screen
 
-If the game looks small centered in the screen, add the `WINEDLLOVERRIDE="ddraw=n,b"` environment variable.
+If the game looks small centered in the screen, add the `WINEDLLOVERRIDES="ddraw=n,b"` [environment variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables).
 
 ### Failed to initialize DirectX on MacOS
 
-On MacOS the game seems to work fine with either Wine-Crossover-Latest and Wine-Staging with DXVK, but needs the `WINEDLLOVERRIDE="ddraw=n,b"` to solve a filed to initialize DirectX crash.
+On MacOS the game seems to work fine with either Wine-Crossover-Latest and Wine-Staging with DXVK, but needs the `WINEDLLOVERRIDES="ddraw=n,b"` to solve a filed to initialize DirectX crash.
+
+## Resident Evil 3 from GOG
+
+The game seems to work just fine OOTB on Linux.
+
+Press F1 for in-game settings.
+
+### Fix "Internal Error" crash on MacOS
+
+Set the `WINEDLLOVERRIDES="ddraw=n,b"` [environment variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables).
+
+### Fix game crashing after initial cinematic on MacOS
+
+This seems to happen with Wine-Crossover-latest. Use Wine-Staging instead.
