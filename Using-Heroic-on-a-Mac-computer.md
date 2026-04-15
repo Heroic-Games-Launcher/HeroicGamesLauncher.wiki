@@ -10,7 +10,7 @@ Mac gaming is not as mature as linux or Windows, so you might need to try differ
 
 ### Wine-Crossover
 
-Heroic allows installing `Wine-Crossover` builds from https://github.com/Gcenx/winecx/releases/tag/crossover-wine-23.7.1-1. Many games will work just fine with this Wine flavor and it's compatible both with Intel and Apple Silicon chips.
+Heroic allows installing `Wine-Crossover` builds from https://github.com/Gcenx/winecx/releases. Many games will work just fine with this Wine flavor and it's compatible both with Intel and Apple Silicon chips.
 
 It has limitations and known issues:
 - it is based on Crossover 23, while newest Crossover is at version 25 at the moment of writing this, so it's outdated
@@ -22,7 +22,7 @@ Note this is NOT the commercial version of Crossover from CodeWeavers (listed be
 
 ### Wine-Staging (Wine-Devel)
 
-Heroic allows installing Wine-Staging/Wine-Devel builds from https://github.com/Gcenx/macOS_Wine_builds/releases/tag/10.12. This is based on Wine itself instead of Crossover and it's more up-to-date and may fix issues in some games. this is compatible with both Intel and Apple Silicon chips.
+Heroic allows installing Wine-Staging/Wine-Devel builds from https://github.com/Gcenx/macOS_Wine_builds/releases. This is based on Wine itself instead of Crossover and it's more up-to-date and may fix issues in some games. this is compatible with both Intel and Apple Silicon chips.
 
 ### Game Porting Toolkit (GPTK)
 
