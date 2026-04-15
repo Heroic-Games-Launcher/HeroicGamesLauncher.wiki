@@ -42,6 +42,42 @@ This is the most powerful version of the pack, it gets more frequent updates, it
 
 There are more tools like Sikarugir that are not yet compatible with Heroic (at the moment of writing this page)
 
+## Running DirectX games
+
+DirectX is not supported natively, so different API translation layers are available:
+
+### DXVK (DXVK-MacOS)
+
+[DXVK-MacOS](https://github.com/Gcenx/DXVK-macOS) is a fork of [DXVK](https://github.com/doitsujin/dxvk) that converts DX calls to Vulkan. Even though it's pretty outdated, it works fine for many games. It is the recommended to use with Wine-Crossover and an option for both the commercial Crossover (I'm not sure if Crossover keeps it more up-to-date though) and WineStaging.
+
+Only supports DirectX 10 and 11.
+
+Note that this is the only available option for Intel macs.
+
+### DXMT
+
+[DXMT](https://github.com/3Shain/dxmt) is a translation layer that uses Metal (Mac's graphics API) under the hood. It works really good in general, is more up-to-date, and it's available for both Wine Staging and the commercial Crossover.
+
+Only supports DirectX 10 and 11.
+
+This is only available for Apple Silicon chips. (even though DXMT has some experimental support for Intel macs, that's something left for the users to experiment)
+
+### D3DMetal
+
+D3DMetal is a graphics API translation layer from the game porting toolkit supporting DirectX 11 and DirectX 12 games. This is used by GamePortingToolkit and can be used by the commercial Crossover.
+
+Only supports Direct3D 11 and 12.
+
+This is only available for Apple Silicon macs.
+
+### Wined3d
+
+This is the default API translation layer by Wine, it is used when the `Auto Install DXVK` option is disabled when using Wine-Staging or Wine-Crossover. The performance is not good and we do not recommend using it unless the other options don't work.
+
+Only supports DirectX 11 and below.
+
+> Note that [Sikarugir supports all](https://github.com/Sikarugir-App/Sikarugir) these options too.
+
 ## Will "my game" work?
 
 As mentioned before, you have to try the different layers and hope for the best, there's a not-small chance for games to just not work on MacOS (games with Anti-Cheat software will almost always not work on MacOS).
