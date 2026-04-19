@@ -1,3 +1,5 @@
+## UPDATE: this doesn't seem to work anymore (2026-04-19), if this starts working again I'll update this page, but currently it can't be installed in Heroic
+
 IMPORTANT: This guide is written on 2026-04-10, Steam working or not with Wine-Staging can change at any time if Steam gets an update and the only support that will be provided is to wait until a new version of Wine-Staging solves the compatibility.
 
 IMPORTANT 2: This guide has instructions to install Steam for Windows on MacOS. The fact that Steam works does not mean that any game from Steam will work and, given that it can only be used with Wine-Staging, if a game does not work there's really not much that can be done to troubleshoot it.
