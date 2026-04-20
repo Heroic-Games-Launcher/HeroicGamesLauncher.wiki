@@ -28,7 +28,7 @@ It can use Wined3d, DXVK, and DXMT (check those below).
 
 ### Game Porting Toolkit (GPTK)
 
-Heroic allows installing Game Porting Toolkit builds from https://github.com/Gcenx/game-porting-toolkit/releases. This is based on [Apple's Game Porting Toolkit](https://developer.apple.com/games/game-porting-toolkit). It's meant to be used for modern games that require DX11 or DX12 and only runs on Apple Silicon chips. It uses D3DMetal.
+Heroic allows installing Game Porting Toolkit builds from https://github.com/Gcenx/game-porting-toolkit/releases. This is based on [Apple's Game Porting Toolkit](https://developer.apple.com/games/game-porting-toolkit), which is based on an older version of Wine. It's meant to be used for modern games that require DX11 or DX12 and only runs on Apple Silicon chips. It uses D3DMetal.
 
 ### Whisky
 
