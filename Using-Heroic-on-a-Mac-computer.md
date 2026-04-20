@@ -24,9 +24,11 @@ Note this is NOT the commercial version of Crossover from CodeWeavers (listed be
 
 Heroic allows installing Wine-Staging/Wine-Devel builds from https://github.com/Gcenx/macOS_Wine_builds/releases. This is based on Wine itself instead of Crossover and it's more up-to-date and may fix issues in some games. this is compatible with both Intel and Apple Silicon chips.
 
+It can use Wined3d, DXVK, and DXMT (check those below).
+
 ### Game Porting Toolkit (GPTK)
 
-Heroic allows installing Game Porting Toolkit builds from https://github.com/Gcenx/game-porting-toolkit/releases. This is based on [Apple's Game Porting Toolkit](https://developer.apple.com/games/game-porting-toolkit). It's meant to be used for modern games that require DX11 or DX12 and only runs on Apple Silicon chips.
+Heroic allows installing Game Porting Toolkit builds from https://github.com/Gcenx/game-porting-toolkit/releases. This is based on [Apple's Game Porting Toolkit](https://developer.apple.com/games/game-porting-toolkit). It's meant to be used for modern games that require DX11 or DX12 and only runs on Apple Silicon chips. It uses D3DMetal.
 
 ### Whisky
 
