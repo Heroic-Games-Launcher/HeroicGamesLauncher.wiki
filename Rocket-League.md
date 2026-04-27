@@ -36,7 +36,9 @@ Make sure this is a plain text file, that it is NOT a rich text file.
 
 ## On MacOS
 
-Psyonix announced they will add EAC to the game in April the 28th, 2026. **This means the game will completely stop working on MacOS since that date, there's no way to get it to work as there's no way to bypass EAC.**
+Psyonix announced they will add EAC to the game in April the 28th, 2026.
+
+### This means the game will completely stop working on MacOS since that date, there's no way to get it to work as there's no way to bypass EAC
 
 Mac users will have ONLY these alternatives:
 - if you have an Intel mac, you can install windows/linux on it or use a streaming service like GeForce Now
