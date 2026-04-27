@@ -34,6 +34,14 @@ Make sure this is a plain text file, that it is NOT a rich text file.
 
 ## On MacOS
 
+Psyonix announced they will add EAC to the game in April the 28th, 2026. **This means the game will completely stop working on MacOS since that date, there's no way to get it to work as there's no way to bypass EAC.**
+
+Mac users will have ONLY these alternatives:
+- if you have an Intel mac, you can install windows/linux on it or use a streaming service like GeForce Now
+- if you have an Apple Silicon mac, in this case the only option is a streaming service (you cannot install Windows in these machines and Asahi Linux -the only linux distro that works on some M chips- is not compatible with EAC either)
+
+<details>
+  <summary>Old content, does not apply anymore since EAC is added</summary>
 If you are on an Apple Silicon (M chip), the best way to run the game for free is using the Game Porting Toolkit (3.0 at the moment of writing this). If you are on an Intel chip, you can use Wine-Crossover or Wine-Staging to play it for free but there's a known issue with DXVK on Mac that will not render the name plates explained below.
 
 If you own the commercial Crossover, you can use it with any chip and it will work fine.
