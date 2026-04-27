@@ -4,6 +4,8 @@ The game should work just fine out of the box with GE-Proton.
 
 ### Bakkesmod
 
+Psyonix is adding EAC in April the 28th, 2026. This means bakkesmod will stop working for online matches. It will only work on offline/local matches.
+
 To use bakkesmod, follow these instructions:
 
 1) Download Rocket League normally on Heroic and run it once
