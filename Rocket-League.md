@@ -24,7 +24,7 @@ start BakkesMod.exe
 echo BakkesMod started, starting Rocket League: %RL_PATH%
 Z:
 cd %RL_PATH%
-RocketLeague.exe %*
+Launcher.exe -noeac %*
 ```
 
 Make sure this is a plain text file, that it is NOT a rich text file.
@@ -93,7 +93,7 @@ start BakkesMod.exe
 echo BakkesMod started, starting Rocket League: %RL_PATH%
 Z:
 cd %RL_PATH%
-RocketLeague.exe %*
+Launcher.exe -noeac %*
 ```
 
 Make sure this is a plain text file, that it is NOT a rich text file.
