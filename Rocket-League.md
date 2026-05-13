@@ -126,7 +126,9 @@ If this window does not show up, try some of these possible soliutions:
 
 ### Anticheat
 
-Psyonix announced they will add EAC to the game in April 2026. **This means the game will completely stop working on MacOS, there's no way to get it to work as there's no way to bypass EAC.**
+Psyonix announced they will add EAC to the game in April 2026. **This means the game will completely stop working on MacOS for online matches, there's no way to get it to work as there's no way to bypass EAC.**
+
+The game provides a `No Easy Anti Cheat` option that disables online gaming that can only be used for local/offline matches.
 
 Mac users will have ONLY these alternatives:
 - if you have an Intel mac, you can install windows on it or use a streaming service like GeForce Now
