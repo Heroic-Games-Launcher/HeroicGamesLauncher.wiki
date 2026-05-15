@@ -31,7 +31,7 @@ Extra notes:
 
 #### MacOS
 
-For MacOS, the best result I got was using Wine-Crossover-latest and adding wine dll override for the `mciavi32.dll` file. Get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this [environment variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables) `WINEDLLOVERRIDES="ddraw,mciavi32=n,b"`. The `ddraw` override is needed to fix the Graphics Device error, the `mciavi32` iveride is needed to fix the black videos.
+For MacOS, the best result I got was using Wine-Crossover-latest and adding wine dll override for the `mciavi32.dll` file. Get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this [environment variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables) `WINEDLLOVERRIDES="ddraw,mciavi32=n,b"`. The `ddraw` override is needed to fix the Graphics Device error, the `mciavi32` override is needed to fix the black videos.
 
 If you don't have a windows installation to get the DLL from, expand the next details:
 
