@@ -133,8 +133,8 @@ For Linux games, check https://github.com/Heroic-Games-Launcher/HeroicGamesLaunc
 
 > Based on https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/issues/5637
 
-1 - Open the install directory of the game (3-dots menu > Browse Files)
-2 - Create a plain text file named `override.cfg` next to the `CassetteBeasts.exe` file with the following content:
+1. Open the install directory of the game (3-dots menu > Browse Files)
+2. Create a plain text file named `override.cfg` next to the `CassetteBeasts.exe` file with the following content:
 
 ```
 [rendering]
