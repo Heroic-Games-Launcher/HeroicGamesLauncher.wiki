@@ -127,6 +127,8 @@ For Linux games, check https://github.com/Heroic-Games-Launcher/HeroicGamesLaunc
 
 ### Cassette Beasts
 
+------
+
 #### Fix invisible / partially invisible elements on Mac
 
 > Based on https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/issues/5637
