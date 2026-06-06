@@ -124,3 +124,20 @@ Since you are here, it means you already installed the game, so you can move it 
 
 For MacOS games, check https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/EA-Games-on-Mac
 For Linux games, check https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/How-to-install-EA-Games-on-Linux
+
+### Cassette Beasts
+
+#### Fix invisible / partially invisible elements on Mac
+
+> Based on https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/issues/5637
+
+1 - Open the install directory of the game (3-dots menu > Browse Files)
+2 - Create a plain text file named `override.cfg` next to the `CassetteBeasts.exe` file with the following content:
+
+```
+[rendering]
+quality/depth_prepass/disable_for_vendors=""
+quality/depth_prepass/enable=true
+```
+
+Note that the file MUST be a plain text file, it should NOT be a rich format like RTF, DOC, etc. If you are not sure how to do that, click [here](https://gist.github.com/arielj/72dd482c6495d861d0e8fd384fd46950), then click "Download ZIP", and extract the `override.cfg` file to the correct place.
