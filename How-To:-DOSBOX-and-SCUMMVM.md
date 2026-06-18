@@ -33,19 +33,19 @@ In case of the Heroic Flatpak, you will need to add permissions to allow Heroic 
 1. Open your software manager and search for "DOSBox Staging", double check that the software manager is installing the Flatpak version and install the application.
    * If you are on KDE (SteamOS), the software manager is named "Discover". If you are on GNOME, the software manager is named "Software".
    * Alternatively, you can open a terminal and type `flatpak install io.github.dosbox-staging` to install the DOSBOX Staging Flatpak. 
-2. Open your software manager and search for "Flatseal", double check that the software manager is installing the Flatpak version and install the application.
-   * If you are on KDE (SteamOS included), the software manager is named "Discover". If you are on GNOME, the software manager is named "Software".
-   * Alternatively, you can open a terminal and type `flatpak install com.github.tchx84.Flatseal` to install the Flatseal Flatpak. 
+2. Do the same for ScummVM (`org.scummvm.ScummVM`) and Flatseal (`com.github.tchx84.Flatseal`)
 3. Open Flatseal and select `Heroic Games Launcher` on the left-hand side of the screen.
 4. Scroll down to `Session Bus`, `Talks`, click the `+` icon and type the following:
    * `org.freedesktop.Flatpak`
    * ![image](https://github.com/user-attachments/assets/8eaf0d36-ef45-43b4-a164-516d69b15d2f)
 5. The input will automatically be saved, you may now exit out of Flatseal. If you had the Heroic Games Launcher open previously, exit and reopen the application for the Flatpak permission to properly apply. 
-6. Heroic will now automatically use DOSBOX Staging for any applicable games.
+6. Heroic will now automatically use DOSBOX Staging and ScummVM for any applicable games.
 
 ***
 
 ## Advanced Configuration
+
+<details>
 
 ### Manually getting DOSBOX/ScummVM command arguments
 
@@ -127,3 +127,5 @@ In example command will look like
     "version": 1
 }
 ```
+
+</details>
