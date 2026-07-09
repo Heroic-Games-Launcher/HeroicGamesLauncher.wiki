@@ -49,6 +49,19 @@ This is meant to solve this issue:
 
 <img width="948" height="308" alt="image" src="https://github.com/user-attachments/assets/34dc018b-3b2b-431f-80fe-5fa5d6f650c3" />
 
+There are 2 options:
+- installing the VulkanRT redistributable
+- or, configure the app to use DirectX
+
+For the first option:
+
+- Open the game's settings in heroic
+- Wine tab
+- Click "Run exe in prefix"
+- Select the "VulkanRT...exe" file in the "Redistributables" folder inside the game's install directory
+
+For the second option:
+
 1. in Heroic, in the game's settings, in the [Environment variables table](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables), add this one (check attached image on how it should look like after added) `Variable Name` => `WINEDLLOVERRIDES`, `Value` => `vulkan-1=n,b`. It should look like this:
 
 <img width="655" height="91" alt="image" src="https://github.com/user-attachments/assets/6b00d378-40c8-41e1-bd36-70effc9e1156" />
