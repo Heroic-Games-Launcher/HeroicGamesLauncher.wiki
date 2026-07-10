@@ -10,12 +10,12 @@ The game has these 2 issues in both Linux and Mac. At the moment of writing this
 
 #### Linux
 
-- Option 1: Use Proton Experimental to fix the videos, add the `WINEDLLOVERRIDES="ddraw=n,b"` [env variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables) to fix the Graphics Device Error (You have to enable Steam protons in General Settings > Advanced > `Allow using Valve Proton builds to run games`)
-- Option 2: Use GE-Proton or proton-cachyos without proton fixes by adding the `PROTONFIXES_DISABLE=1` [env variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables). This fixes both issues but videos use only the top-left quadrant of the screen
-- Option 3: Use GE-Proton or proton-cachyos, get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this [environment variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables) `WINEDLLOVERRIDES="mciavi32=n,b"`. This fixes both issues and videos play properly fullscreen
+- Option 1: (UPDATE july 2026) Use an up-to-date GE-Proton 11 or proton-cachyos, game works out of the box
+- Option 2: Use Proton Experimental to fix the videos, add the `WINEDLLOVERRIDES="ddraw=n,b"` [env variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables) to fix the Graphics Device Error (You have to enable Steam protons in General Settings > Advanced > `Allow using Valve Proton builds to run games`)
+- Option 3: Use GE-Proton or proton-cachyos without proton fixes by adding the `PROTONFIXES_DISABLE=1` [env variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables). This fixes both issues but videos use only the top-left quadrant of the screen
+- Option 4: Use GE-Proton or proton-cachyos, get a copy of the `SysWOW64/mciavi32.dll` from a Windows installation (not from `System32`), copy the file in the game's install directory, and add this [environment variable](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Environment-Variables#how-to-set-environment-variables) `WINEDLLOVERRIDES="mciavi32=n,b"`. This fixes both issues and videos play properly fullscreen
 
 Extra notes:
-- eventually, GE-Proton and proton-cachyos will include the fix from proton experimental and they will work out of the box with no env variables needed
 - for option 3, if you don't have a Windows machine, you can extract the mciavi32.dll file from a Windows install ISO, check below for the steps
 
 <details>
