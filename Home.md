@@ -4,7 +4,7 @@ Welcome to the Heroic Games Launcher wiki!
 Heroic Games Launcher, or simply "Heroic", is a native GUI alternative to multiple launchers for Linux, Windows and MacOS.
 It is open source under GPLv3 and is maintained by a community of developers that work **for free on their free time**.
 
-Currently, Heroic supports Epic games (through Legendary, a CLI tool that deals with authentication, downloading, and launching Epic Games), GOG games (through GOGdl, a CLI tool that deals with authentication, downloading, and launching GOG games), and Amazon games (through Nile, a CLI tool that deals with authentication, downloading, and launching Amazon games).
+Currently, Heroic supports Epic games (through [Legendary](<https://github.com/legendary-gl/legendary/>), a CLI tool that deals with authentication, downloading, and launching Epic Games), GOG games (through [gogdl](<https://github.com/Heroic-Games-Launcher/heroic-gogdl>), a CLI tool that deals with authentication, downloading, and launching GOG games), and Amazon games (through [Nile](<https://github.com/imLinguin/nile>), a CLI tool that deals with authentication, downloading, and launching Amazon games).
 
 Support to add your own games and websites (think Steam's "Add Non-Steam Game" feature) is also available. 
 
