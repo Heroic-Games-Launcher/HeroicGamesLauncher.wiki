@@ -7,7 +7,7 @@ This page covers different problems related to launching Rockstar Games owned in
 ![image](https://github.com/user-attachments/assets/5cad053a-8b97-4158-99af-215ce363da64)
 
 If you are on **WINDOWS**, you have to do these steps manually:
-- Download the custom `EpicGamesLauncher.exe` file from https://github.com/Etaash-mathamsetty/heroic-epic-integration/releases (this is NOT the real Epic Games Launcher, it's just a wrapper exe with the same file name)
+- Download the custom `EpicGamesLauncher.exe` file from https://github.com/BananaWorks07/heroic-epic-integration/releases/latest/download/EpicGamesLauncher.exe (this is NOT the real Epic Games Launcher, it's just a wrapper exe with the same file name)
 - Put the `EpicGamesLauncher.exe` file in the install directory of the game (next to the `PlayGTAV.exe` or `PlayRDR2.exe` files)
 - Create a text file (1) called `fix.bat` in the install directory (next to the `PlayGTAV.exe`) with this content `start "" EpicGamesLauncher.exe PlayGTAV.exe %*` (replace with `PlayRDR2.exe` as needed) (2)
 - In the game's settings in Heroic, in the `Advanced` tab, select the created `fix.bat` file in the `Select an alternative EXE to run` field
