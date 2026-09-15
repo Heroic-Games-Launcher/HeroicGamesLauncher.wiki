@@ -33,6 +33,10 @@ On Linux, you'll need GE-Proton9-27 or newer. It seems to fail with 10-31 and 10
 
 On Mac, the Enhanced version of the game currently does not work.
 
+### Error "ucrtbase.dll._strerror_s" on Linux
+
+Users have reported that deleting the prefix and installing `vcrun2019` fixes this issue (game settings in heroic > wine tab > winetricks > search `vcrun2019` > install).
+
 ## Rockstar Games on MacOS
 
 To run GTAV or RDR2 on Mac, neither the free `wine-crossover` wine nor the game porting toolkit that can be installed with Heroic work.
