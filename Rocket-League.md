@@ -1,3 +1,9 @@
+## Select your platform
+
+- [On Linux](#on-linux)
+- [On Mac](#on-mac)
+- [On Windows](#on-windows)
+
 ## On Linux
 
 The game should work just fine out of the box with GE-Proton.
@@ -49,6 +55,7 @@ Mac users will have ONLY these alternatives:
 If you are on an Apple Silicon (M chip), the best way to run the game for free is using the Game Porting Toolkit (3.0 at the moment of writing this). If you are on an Intel chip, you can use Wine-Crossover or Wine-Staging to play it for free but there's a known issue with DXVK on Mac that will not render the name plates explained below.
 
 If you own the commercial Crossover, you can use it with any chip and it will work fine.
+</details>
 
 ### Missing name plates
 
@@ -129,3 +136,17 @@ Psyonix announced they will add EAC to the game in April 2026. **This means the 
 Mac users will have ONLY these alternatives:
 - if you have an Intel mac, you can install windows on it or use a streaming service like GeForce Now
 - if you have an Apple Silicon mac, you cannot install windows, in this case the only option is a streaming service
+
+-----------
+
+## On Windows
+
+### Missing Easy Anti-Cheat
+
+Open a command prompt and run
+
+```
+C:\Users\alkaf\Games\Heroic\rocketleague\Binaries\Win64\EasyAntiCheat\EasyAntiCheat_EOS_Setup.exe" install e6bcca5b37d0457ca881aec508205542
+```
+
+That will re-install the EAC service.
