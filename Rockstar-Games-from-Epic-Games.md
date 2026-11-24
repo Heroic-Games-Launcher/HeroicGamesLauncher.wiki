@@ -101,3 +101,32 @@ Open up an administrative PowerShell by right-clicking the Windows logo in your 
 In the command prompt that opens, type in `reg add HKCR\com.epicgames.launcher /f` and press enter. Once you've done that, the command prompt should look like this:
 
 ![image](https://github.com/user-attachments/assets/aca59f88-419d-46ce-b15b-0f40ee52adcf)
+## Red Dead Redemption 2 (Epic) — infinite loading screen on Steam Deck
+
+Applies to RDR2 from Epic, played on Steam Deck via Heroic. Symptoms: the game hangs on an infinite loading screen for both Story mode and the Benchmark.
+
+### Fix (all four steps are required together)
+
+1. **Install VulkanRT into the prefix**
+   - Heroic → game settings → **Wine** tab → **Run exe in prefix**
+   - Select `VulkanRT-*.exe` from the game's `Redistributables` folder
+
+2. **Set the DLL override**
+   - Heroic → game settings → **Advanced** → **Environment Variables**
+   - `WINEDLLOVERRIDES` = `vulkan-1=n,b`
+
+3. **Switch the graphics API to Vulkan** in `system.xml`
+   - File location: `<prefix>/drive_c/users/steamuser/Documents/Rockstar Games/Red Dead Redemption 2/Settings/system.xml`
+   - The file only exists **after the first launch** of the game.
+   - Set: `<API>kSettingAPI_Vulkan</API>`
+
+4. **Use adapter index 0** in the same `system.xml`
+   - Set: `<adapterIndex value="0" />`
+   - Index `1` is `llvmpipe` (CPU rendering), which is why the game never finishes loading.
+
+### ⚠️ Important
+
+Do **not** combine VulkanRT with DX12. VulkanRT installs an old loader (2019, 1.1.108). With `kSettingAPI_DX12` the game crashes on startup with a null-pointer access violation.
+
+- If you want **Vulkan**: use `WINEDLLOVERRIDES=vulkan-1=n,b` (steps above).
+- If you want **DX12**: skip VulkanRT and use `WINEDLLOVERRIDES=vulkan-1=b` instead, keeping the API as DX12.
