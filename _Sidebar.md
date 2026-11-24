@@ -18,3 +18,9 @@
   * [Gamepad Navigation](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Gamepad-Navigation)
 * [Custom Themes](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Custom-Themes)
 * [Trivia](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Trivia)
+* New features
+  * [Console Mode](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Console-Mode)
+  * [Deals](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Deals)
+  * [Library Editing and Achievements](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Library-Editing-and-Achievements)
+  * [Zoom Platform](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Zoom-Platform)
+  * [Proton-CachyOS and UMU](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Proton-CachyOS-and-UMU)

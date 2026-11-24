@@ -1,146 +1,99 @@
+# Using Heroic on a Mac computer
+
 ## OS Version
 
-We always recommend using the latest version of the OS, the tools Heroic uses require usually either the latest or the previous version of the OS to even run.
+We always recommend the latest macOS version. Heroic requires macOS 12 or newer.
 
 ## Compatibility Layers
 
-Heroic supports different compatibility layer for MacOS. These tools are used to run Windows builds of games.
-
-Mac gaming is not as mature as linux or Windows, so you might need to try different compatibility layers for some games or do some tweaking (one game may not work with GPTK but work with Wine-Crossover, or be usable with Wine-Staging but have better performance with the commercial Crossover, you'll have to play around with the options and find out what works better in your case).
+Heroic supports several compatibility layers to run Windows games on macOS. Mac gaming is less mature than on Linux/Windows; you may need to try different layers.
 
 ### Wine-Crossover
 
-Heroic allows installing `Wine-Crossover` builds from https://github.com/Gcenx/winecx/releases. Many games will work just fine with this Wine flavor and it's compatible both with Intel and Apple Silicon chips.
+Heroic installs `Wine-Crossover` builds from https://github.com/Gcenx/winecx/releases. Current mirrored build: 23.7.1-1 (based on Crossover 23). Works on Intel and Apple Silicon.
 
-It has limitations and known issues:
-- it is based on Crossover 23, while newest Crossover is at version 25 at the moment of writing this, so it's outdated
-- it does not support DX12 games
-- many games show invisible content due to a known issues for DXVK for Mac
-- check the release notes on that repo for more details
+Limitations:
+- Based on Crossover 23, while commercial Crossover is at 26.x (27 preview available).
+- Does not support DX12.
+- Many games show invisible content due to a DXVK-on-Mac issue.
+- See the release notes for details.
 
-Note this is NOT the commercial version of Crossover from CodeWeavers (listed below)
+This is NOT the commercial Crossover.
 
 ### Wine-Staging (Wine-Devel)
 
-Heroic allows installing Wine-Staging/Wine-Devel builds from https://github.com/Gcenx/macOS_Wine_builds/releases. This is based on Wine itself instead of Crossover and it's more up-to-date and may fix issues in some games. this is compatible with both Intel and Apple Silicon chips.
-
-It can use Wined3d, DXVK, and DXMT (check those below).
+Heroic installs Wine-Staging from https://github.com/Gcenx/macOS_Wine_builds/releases (current 11.21). Based on Wine, more up-to-date. Intel and Apple Silicon. Supports Wined3d, DXVK, DXMT.
 
 ### Game Porting Toolkit (GPTK)
 
-Heroic allows installing Game Porting Toolkit builds from https://github.com/Gcenx/game-porting-toolkit/releases. This is based on [Apple's Game Porting Toolkit](https://developer.apple.com/games/game-porting-toolkit), which is based on an older version of Wine. It's meant to be used for modern games that require DX11 or DX12 and only runs on Apple Silicon chips. It uses D3DMetal.
+Heroic installs GPTK builds from https://github.com/Gcenx/game-porting-toolkit/releases (current Game-Porting-Toolkit-3.0-3). Based on Apple's Game Porting Toolkit. Modern DX11/DX12 games, Apple Silicon only, uses D3DMetal. Wired Xbox controller fix landed in 3.0.2+.
 
 ### Whisky
 
-Heroic supports using Whisky as a compatibility layer, but it's not maintained anymore and not recommended! You can still use it if you know what you are doing, but don't ask for support using it, try the other options instead (GPTK will most likely work better and is up-to-date).
+Heroic can use Whisky, but it is discontinued (April 2025; repo read-only since May 2025) and not recommended. Community forks exist but are unsupported. Prefer GPTK/Wine-Staging/Crossover.
 
-### Crossover
+### Crossover (commercial)
 
-Heroic supports using the commercial Crossover (either paid or the 14-days free trial) from https://www.codeweavers.com/crossover. Check [Crossover's guide on how to integrate it with Heroic](https://support.codeweavers.com/common-actions/heroic-games-launcher-in-crossover).
-
-This is the most powerful version of the pack, it gets more frequent updates, it supports both Intel and Apple Silicon chips, it supports multiple graphics layers to pick from and also supports running more software. But this is a paid option, you can try it for a few days for free but you'll need to buy a license to use it eventually. 
+Heroic supports the commercial Crossover (14-day free trial, then paid) from https://www.codeweavers.com/crossover (current 26.x; 27 preview). Most powerful: frequent updates, Intel + Apple Silicon, multiple graphics layers. See Crossover's Heroic integration guide.
 
 ### Others
 
-There are more tools like Sikarugir that are not yet compatible with Heroic (at the moment of writing this page)
+Tools like Sikarugir are not yet compatible with Heroic.
 
 ## Running DirectX games
 
-DirectX is not supported natively, so different API translation layers are available:
-
-### DXVK (DXVK-MacOS)
-
-[DXVK-MacOS](https://github.com/Gcenx/DXVK-macOS) is a fork of [DXVK](https://github.com/doitsujin/dxvk) that converts DX calls to Vulkan. Even though it's pretty outdated, it works fine for many games. It is the recommended to use with Wine-Crossover and an option for both the commercial Crossover (I'm not sure if Crossover keeps it more up-to-date though) and WineStaging.
-
-Only supports DirectX 10 and 11.
-
-Note that this is the only available option for Intel macs.
-
-### DXMT
-
-[DXMT](https://github.com/3Shain/dxmt) is a translation layer that uses Metal (Mac's graphics API) under the hood. It works really good in general, is more up-to-date, and it's available for both Wine Staging and the commercial Crossover.
-
-Only supports DirectX 10 and 11.
-
-This is only available for Apple Silicon chips. (even though DXMT has some experimental support for Intel macs, that's something left for the users to experiment)
-
-### D3DMetal
-
-D3DMetal is a graphics API translation layer from the game porting toolkit supporting DirectX 11 and DirectX 12 games. This is used by GamePortingToolkit and can be used by the commercial Crossover.
-
-Only supports Direct3D 11 and 12.
-
-This is only available for Apple Silicon macs.
-
-### Wined3d
-
-This is the default API translation layer by Wine, it is used when the `Auto Install DXVK` option is disabled when using Wine-Staging or Wine-Crossover. The performance is not good and we do not recommend using it unless the other options don't work.
-
-Only supports DirectX 11 and below.
-
-> Note that [Sikarugir supports all](https://github.com/Sikarugir-App/Sikarugir) these options too.
+- **DXVK (DXVK-MacOS)**: fork converting DX to Vulkan. Outdated (v1.10.3-20230507-repack) but works for many. DX10/11 only. Only option for Intel Macs.
+- **DXMT**: Metal-based, more up-to-date (v0.80). DX10/11. Apple Silicon (experimental Intel). Last MIT-licensed release; v0.81 planned.
+- **D3DMetal**: DX11/12. Apple Silicon only (GPTK + commercial Crossover).
+- **Wined3d**: default, not recommended. DX11 and below.
 
 ## Will "my game" work?
 
-As mentioned before, you have to try the different layers and hope for the best, there's a not-small chance for games to just not work on MacOS (games with Anti-Cheat software will almost always not work on MacOS).
+Try the layers and hope for the best. Anti-cheat titles almost never work on macOS.
 
-Here are some resources you can check too (keep in mind everything is crowd-sources, so things can be outdated or incorrect):
-- [Crossover compatibility](https://www.codeweavers.com/compatibility) (to use the commercial Crossover)
+Resources:
+- [Crossover compatibility](https://www.codeweavers.com/compatibility)
 - [AppleGamingWiki](https://www.applegamingwiki.com/wiki/Home)
-- [My personal tests for an M4 mac](https://docs.google.com/spreadsheets/d/1qvM4HpYLrDCi69nejKF3NIbqxr3RJZV3qQM9mL0u2Y0/edit?gid=1924600756#gid=1924600756)
-- [My personal tests for an Intel mac](https://docs.google.com/spreadsheets/d/1qvM4HpYLrDCi69nejKF3NIbqxr3RJZV3qQM9mL0u2Y0/edit?gid=1942809985#gid=1942809985)
-- There might be more, reach out through Discord if you want to add more information here
+- Personal test spreadsheets (see original page)
 
 ## Apple Silicon (M chips)
 
 ### Rosetta
 
-Apple Silicon chips require a translation layer to understand software made for x86/64 architecture. Apple provides `Rosetta` for this and you'll need this in order to play Windows games through wine/crossover/gptk.
+Required for x86/64 software. Install/update with `softwareupdate --install-rosetta`. Missing/outdated Rosetta shows `Error: spawn Unknown system error -86`.
 
-To install or update it, open a terminal and run this command:
+### DXMT (M chips only)
 
-```sh
-softwareupdate --install-rosetta
-```
-
-When Rosetta is missing or outdated, this error shows up in the logs:
-
-```
-Error: spawn Unknown system error -86
-```
+Added in 2.19. Install a Wine-Staging version in the Wine/Proton Manager; two variants appear (DXVK and DXMT). Only applies to new Wine-Staging installs; reinstall an existing version to get the DXMT variant.
 
 ## Intel chips
 
-Mac computers with Intel chips do not need a translation layer, but they cannot use the modern Game Porting Toolkit. In this case, your options are Wine-Crossover, Wine-Staging/Wine-Devel, or Crossover.
+No translation layer needed, but GPTK is unavailable. Use Wine-Crossover, Wine-Staging or commercial Crossover.
 
 ## Winetricks setup
 
-`winetricks` is a tool used to install libraries and apply changes to wine prefixes. Heroic can apply some known fixes for specific games based on the information we collect at https://github.com/Heroic-Games-Launcher/known-fixes.
+Heroic applies known fixes from https://github.com/Heroic-Games-Launcher/known-fixes. For these, winetricks must be set up:
 
-For these fixes to work, `winetricks` must be setup correctly. When running the Winetricks option in a game's settings dialog, it's common to see these 3 warnings:
+Warnings you may see:
+- `7z not installed!`
+- `cabextract not installed!`
+- `zenity not installed!`
 
-```
-7z not installed! Winetricks might fail to install some packages or even open
-cabextract not installed! Winetricks might fail to install some packages or even open
-zenity not installed! Winetricks might fail to install some packages or even open
-```
+Fixes:
+- `cabextract`: `brew install cabextract` (needed for d3dcompiler fixes).
+- `zenity`: `brew install zenity` (GUI interface).
+- `7z`: `brew install 7zip` then symlink: `sudo ln -s $(which 7zz) $(dirname $(which 7zz))/7z`.
 
-- `cabextract` is needed to install important known-fixes packages like `d3dcompiler`, the easiest way to get it installed is through Homebrew, we recommend [installing Homebrew](https://brew.sh) and then [installing the cabextract package](https://formulae.brew.sh/formula/cabextract#default).
-- `zenity` is needed to run the GUI interface of winetricks, you can ignore it for the known-fixes to work but you might want it if you want to manually play around with things heroic does not provide easy access to, you can install it with Homebrew running `brew install zenity`
-- `7z` can also be installed with Homebrew with `brew install 7zip`, but it only adds the `7zz` command. After that, check where the `7zz` command is with `which 7zz` and create a symlink for `7z` with `sudo ln -s /path_from_which/7zz /path_from_which/7z` so it allows using `7z` as a command too.
-
-> Note these dependencies can also be installed using [MacPorts](https://ports.macports.org/port/cabextract/), and that will work in Heroic after [this is merged](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/pull/5353).
+MacPorts also works (post-PR #5353).
 
 ## Wired Xbox controller not working with GPTK
 
-This is a known issue with the Game Porting Toolkit before version 3.0.2. The easiest solution is to update your GPTK version, other options include switching to something else like Crossover, using the controller wireless, and using a different type of controller that is not Xbox.
+Known issue before GPTK 3.0.2. Update GPTK, use wireless, another controller, or switch to Crossover.
 
-## Incorrect report of available empty space (Not enough space error when installing games)
+## Incorrect report of available empty space
 
-This seems to be related to Time Machine and how it reports empty space in tools like Finder versus what the `df` command returns (that we use in Heroic https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/issues/3178).
-
-The current known solution for this is to disable or cleanup old Time Machine snapshots.
+Related to Time Machine snapshots. Disable or clean up old snapshots.
 
 ## Running Steam for Windows
 
-Read https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Installing-Steam-for-Windows-on-MacOS
+See [Installing Steam for Windows on MacOS](Installing-Steam-for-Windows-on-MacOS). Heroic removed the "Install Steam" button in 2.19; install Steam manually via "Add Game → Run Installer First".

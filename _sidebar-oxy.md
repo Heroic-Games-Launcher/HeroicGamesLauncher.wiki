@@ -8,6 +8,11 @@
   * [How To: DOSBOX and SCUMMVM](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/How-To:-DOSBOX-and-SCUMMVM)
   * [How To: Other Tools and Wrappers](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/How-To:-Other-Tools-and-Wrappers-(gamescope))
   * [How To: Discord Rich Presence RPC Support](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/How-To:-Discord-Rich-Presence-RPC-Support)
+  * [Console Mode](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Console-Mode)
+  * [Deals](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Deals)
+  * [Library Editing and Achievements](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Library-Editing-and-Achievements)
+  * [Zoom Platform](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Zoom-Platform)
+  * [Proton-CachyOS and UMU](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Proton-CachyOS-and-UMU)
 * Platforms
   * Linux and Steam Deck
      * [Linux Quick Start Guide](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Linux-Quick-Start-Guide)
