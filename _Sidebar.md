@@ -5,6 +5,7 @@
 * Linux/Steam Deck/macOS
   * [Glossary](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Glossary)
   * [Game Workarounds](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Game-Workarounds)
+  * [Fortnite on Linux](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux)
   * [Fall Guys](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fall-Guys)
   * [Tony Hawk's Pro Skater 1+2](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Tony-Hawk's-Pro-Skater-1-2)
   * [EOS Overlay](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/EOS-Overlay)
