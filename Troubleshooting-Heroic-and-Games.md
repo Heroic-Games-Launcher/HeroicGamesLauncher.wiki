@@ -30,7 +30,7 @@ Other resources: https://github.com/CommandMC/EpicLinux/wiki and https://github.
 
 ### Fortnite (anticheat)
 
-Fortnite runs on Linux in beta after Epic's EAC Linux v2 setup. See [Fortnite on Linux](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux) for the requirements and steps. On macOS it still does not work.
+Fortnite runs on Linux in beta with Epic's Easy Anti-Cheat setup. See [Fortnite on Linux](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux) for the requirements and steps. On macOS it still does not work.
 
 ### GOG login Cloudflare challenge (fixed in 2.22.4)
 
