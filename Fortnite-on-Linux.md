@@ -2,14 +2,15 @@
 
 Fortnite runs on Linux in beta. Epic enabled Easy Anti-Cheat for Linux, and Heroic runs the Windows game through Proton.
 
-Steam Deck and SteamOS are not supported yet.
+Steam Deck, SteamOS and Steam Machine are not supported yet.
 
 ## Requirements
 
 - Secure Boot on, using your distro's keys (not self-signed).
 - TPM 2.0 on.
 - IOMMU on (Intel VT-d or AMD-Vi).
-- A distro with Epic's setup: Bazzite, CachyOS, Fedora, Nobara, Omarchy or Ubuntu.
+- Kernel lockdown enabled, as part of your distro's Secure Boot setup.
+- A distro covered by Epic's guide. It lists Bazzite, CachyOS, Fedora, Debian/Ubuntu and others; any distro with a key Epic recognizes should work.
 - Heroic as AppImage, deb/rpm or Flatpak. Flatpak needs the EAC helper.
 
 ## Setup
@@ -24,6 +25,13 @@ Flatpak needs the EAC helper on the system:
 
 Then install Fortnite from Heroic.
 
+## Known limitations
+
+- Tournaments are not supported yet.
+- Steam Deck, SteamOS and Steam Machine are not supported yet.
+- Beta: Epic can change the requirements.
+- AreWeAntiCheatYet may still list Fortnite as unsupported.
+
 ## If it does not work
 
-Check Secure Boot (with your distro's keys), TPM 2.0, IOMMU and, on Flatpak, the EAC helper. If all are set, follow Epic's guide for your distro.
+Check Secure Boot with your distro's keys, TPM 2.0, IOMMU, kernel lockdown and, on Flatpak, the EAC helper. If all are set, follow Epic's guide for your distro.
