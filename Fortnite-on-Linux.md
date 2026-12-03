@@ -23,7 +23,7 @@ Flatpak needs the EAC helper on the system:
 2. Run `chmod +x easyanticheat_eos_setup`
 3. Run `sudo ./easyanticheat_eos_setup install standalone`
 
-In Heroic 2.x, open Settings → Advanced and enable **Allow installation of games with broken or denied anticheat** before installing. Heroic still marks Fortnite as denied in its anticheat data, so the install is blocked until this option is on.
+In Heroic 2.x, open Settings → Advanced and enable **Allow installation of games with broken or denied anticheat** before installing. Heroic can still mark Fortnite as denied in its anticheat data, and the install is blocked until this option is on.
 
 Then install Fortnite from Heroic.
 
