@@ -6,13 +6,15 @@ Heroic is a GUI. It does not call Wine/Proton directly; it uses Legendary (Epic)
 
 Stored under:
 
-- **Linux (native):** `~/.config/heroic` (settings, cache, GOG metadata/logs) and `~/.config/legendary` (Epic installed games, metadata, user info).
-- **Linux (Flatpak):** `~/.var/app/com.heroicgameslauncher.hgl/config/heroic/` and `~/.var/app/com.heroicgameslauncher.hgl/config/legendary/`.
-- **Windows:** `%APPDATA%\heroic` (cache/settings) and `%USERPROFILE%\.config\legendary`.
-- **macOS:** `~/Library/Application Support/heroic` (cache/settings) and `~/.config/heroic` / `~/.config/legendary`.
+Primary config folder:
+- **Linux (native):** `~/.config/heroic`
+- **Linux (Flatpak):** `~/.var/app/com.heroicgameslauncher.hgl/config/heroic/`
+- **Windows:** `%APPDATA%\heroic`
+- **macOS:** `~/Library/Application Support/heroic`
 
 Additional Heroic-managed data:
 
+- **Epic Games (Legendary):** `<heroic config>/legendaryConfig` (Epic installed games, metadata, user info).
 - **GOG (gogdl):** `<heroic config>/gogdlConfig/heroic_gogdl` (manifests), plus Heroic's GOG store data in Electron `userData/gog_store`.
 - **Amazon (Nile):** `<heroic config>/nile_config/nile`.
 - **Zoom:** Electron `userData/zoom_store`.
@@ -20,7 +22,7 @@ Additional Heroic-managed data:
 Key files:
 
 - General settings: `config.json`
-- Cache: `store/`
+- Cache: `store_cache/`
 - Per-game settings and logs: `GameConfig/`
 - GOG installed-game manifests: `gogdlConfig/heroic_gogdl/manifests`
 
@@ -30,7 +32,7 @@ Heroic supports Epic, GOG, Amazon, and Zoom. Some titles still need an external 
 
 ### How to read output from a game launch
 
-Open the game page → **Tools** tab → **Latest Log**. All logs are also available in **Heroic Settings → Logs**.
+Open the game page → **Report a problem running this game**. All logs are also available in **Heroic Settings → Logs**.
 
 Use these logs when asking for help. Many common fixes are documented on [AnswersOverflow](https://www.answeroverflow.com/c/812703221789097985) or in the Heroic Discord channel.
 
@@ -47,18 +49,22 @@ Older than 2.3.0: change the Wine version in Game Settings → Wine, or download
 
 ### Game shows installed/uninstalled incorrectly
 
-Refresh the library (user submenu → Refresh Library). If that fails, ask in Discord.
+Refresh the library (⟳ button in the library). If that fails, ask in Discord.
 
 ### Game installed on a different path
 
-Use the "fix installed path" helper on the game page, or edit `.config/legendary/installed.json`.
+If you have moved a game manually (by moving the folder with your file manager), you have to tell Heroic about the new location.
+
+On the game details page, click the 3-dot menu -> "Change install path". Then select the new install path.
+
+If you instead *want to* move the game (meaning you have not moved the folder yourself), choose "Move Game" instead.
 
 ### Heroic doesn't open / blank window
 
 - Close/kill Heroic.
 - Delete `GPUCache`: `$HOME/.config/heroic/GPUCache` or `$HOME/.var/app/com.heroicgameslauncher.hgl/config/heroic/GPUCache` (Flatpak).
 - If still broken, launch with `--disable-gpu` (UI only; does not affect game performance).
-- As a last resort, rename/remove the Heroic and Legendary config folders and log in again.
+- As a last resort, rename/remove the Heroic config folders and log in again.
 
 ### Running Heroic from a terminal
 
